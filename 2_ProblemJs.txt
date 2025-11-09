@@ -1,0 +1,126 @@
+ 🔥 Top 50 Must-Know JavaScript Problems (Junior Level)
+
+(Ranked by Importance & Frequency in Interviews)
+✅ 1. Basic JavaScript (10 Problems)
+
+    Reverse a String (3 ways: loop, split-reverse-join, recursion)
+
+    Check if a String/Numbers is a Palindrome
+
+    Find the Largest/Smallest Number in an Array
+
+    Sum of All Numbers in an Array (reduce vs for loop)
+
+    Remove Duplicates from an Array (Set vs filter)
+
+    Find Factorial (Iterative & Recursive)
+
+    Fibonacci Series (Iterative & Recursive)
+
+    Check if a Number is Prime (Optimize with Math.sqrt)
+
+    Count Vowels in a String (Regex vs loop)
+
+    Find Intersection of Two Arrays
+
+✅ 2. Array Manipulation (15 Problems)
+
+    Map, Filter, Reduce Problems (Most common!)
+
+    Find Second Largest/Smallest Number in an Array
+
+    Find Missing Number in a Range (1 to N)
+
+    Find Pairs in an Array Whose Sum Equals a Target
+
+    Move All Zeros to the End of an Array (In-place?)
+
+    Flatten a Nested Array (Recursive vs flat())
+
+    Find Frequency of Elements in an Array (Hash map)
+
+    Rotate an Array (Left & Right) (Can you do it in O(1) space?)
+
+    Merge Two Sorted Arrays (Two-pointer approach)
+
+    Find First Non-Repeating Element in an Array
+
+    Find Duplicates in an Array (Hash map vs sorting)
+
+    Chunk an Array into Smaller Arrays (e.g., [1,2,3,4] → [[1,2],[3,4]])
+
+    Group Anagrams Together (Sort strings & use a hash map)
+
+    Sort Array of 0’s, 1’s, and 2’s (Dutch Flag Problem)
+
+    Find Common Elements in Two Arrays
+
+✅ 3. String Manipulation (10 Problems)
+
+    Find First Non-Repeating Character in a String (Hash map)
+
+    Check if Two Strings are Anagrams (Sort vs frequency count)
+
+    Longest Substring Without Repeating Characters (Sliding window)
+
+    Count Frequency of Each Character in a String (Hash map)
+
+    Reverse Words in a Sentence (Split, reverse, join)
+
+    Capitalize First Letter of Each Word
+
+    Check if One String is a Rotation of Another (e.g., "abcd" → "cdab")
+
+    Longest Palindromic Substring (Expand around center)
+
+    String Compression (e.g., "aaabb" → "a3b2")
+
+    Check if String Has Balanced Parentheses (Stack approach)
+
+✅ 4. Objects & Data Structures (5 Problems)
+
+    Deep Clone an Object (JSON vs recursive)
+
+    Check if Two Objects are Deeply Equal (Recursive comparison)
+
+    Count Occurrences of Characters Using an Object
+
+    Convert Array to Object (e.g., {id: 1, name: "Alice"})
+
+    Filter Object Properties Based on Condition
+
+✅ 5. Recursion (5 Problems)
+
+    Factorial Using Recursion
+
+    Fibonacci Using Recursion (+ Memoization for optimization)
+
+    Reverse a String Using Recursion
+
+    Flatten a Nested Array Using Recursion
+
+    Find All Subsets (Power Set) of an Array
+
+✅ 6. Functional Programming (5 Problems)
+
+    Implement Custom map Function
+
+    Implement Custom filter Function
+
+    Implement Custom reduce Function
+
+    Debounce Function (Key for front-end interviews!)
+
+    Currying Function (e.g., sum(1)(2)(3) = 6)
+
+💡 Bonus: Advanced Problems (If Time Permits)
+
+    Binary Search Implementation (Must-know for sorted arrays)
+
+    Bubble Sort / Selection Sort (Basic sorting knowledge)
+
+    Call, Apply, Bind Implementation (Master this keyword)
+
+    Promise Chaining & Async/Await (Key for async JS)
+
+    Memoization (Optimize Fibonacci/Recursion)
